@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VoxelAnimals — Fazenda</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐄</text></svg>">
+</head>
+<body>
+  <div id="game"></div>
+
+  <div id="hud">
+    <span id="hud-clock">Dia 1 · 07:00</span>
+    <span id="hud-weather">☀️</span>
+    <span id="hud-herd">🐄 0/50</span>
+    <span id="hud-coins">🪙 0</span>
+    <span id="hud-level">⭐ Nv 1</span>
+    <span id="hud-mkt" title="Mercado Global de hoje"></span>
+    <button id="hud-speed" title="Velocidade do tempo (0/1/2/3)">▶</button>
+    <span class="grow"></span>
+    <button id="btn-village" title="Vila (V)">🏘️ Vila</button>
+    <button id="btn-notes" title="Notificações (N)">📬</button>
+    <button id="btn-market" title="Mercado, pedidos e álbum (P)">💰 Mercado</button>
+    <button id="btn-herd" title="Rebanho (H)">🐄 Rebanho <kbd>H</kbd></button>
+    <button id="btn-build" title="Construir (B)">🔨 Construir <kbd>B</kbd></button>
+    <button id="btn-more" title="Mais: laboratório, minigames, Genépedia…">✚</button>
+    <button id="btn-menu" title="Menu (Esc)">☰</button>
+    <button id="btn-sound" title="Som (M)">🔊</button>
+  </div>
+
+  <div id="tracker"></div>
+  <div id="minimap" title="Clique para aumentar"></div>
+  <div id="photobar"><button id="btn-snap">📷 Salvar PNG (F)</button> <span>Roda = zoom · O = sair</span></div>
+  <div id="toasts"></div>
+  <div id="hint"></div>
+  <div id="label"></div>
+  <div id="panel" class="panel"></div>
+  <div id="build"></div>
+
+  <noscript>Ative o JavaScript para jogar.</noscript>
+  <script src="lib/phaser.min.js"></script>
+  <script src="js/genome.js"></script>
+  <script src="js/herd.js"></script>
+  <script src="js/economy.js"></script>
+  <script src="js/life.js"></script>
+  <script src="js/goals.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/bovine.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/ui-extra.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/save.js"></script>
+  <script src="js/cowAI.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/build.js"></script>
+  <script src="js/farmlife.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/touch.js"></script>
+  <script src="js/online.js"></script>
+</body>
+</html>

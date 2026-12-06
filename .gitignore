@@ -1,0 +1,6 @@
+tools/out/
+__pycache__/
+.playwright-mcp/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{background:#6aa848;margin:0;font:12px monospace;color:#fff}canvas{image-rendering:pixelated;margin:2px;vertical-align:bottom}.row{padding:4px}</style></head><body>
+<script src="../js/genome.js"></script><script src="../js/herd.js"></script><script src="../js/art.js"></script>
+<script>
+const Z=4;
+function show(cv,label){const c=document.createElement('canvas');c.width=cv.width*Z;c.height=cv.height*Z;const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(cv,0,0,c.width,c.height);document.body.appendChild(c);}
+const herd=Herd.create();
+BREEDS.forEach((b,i)=>{
+  for(const sex of ['F','M']){
+    const r=Herd.addFounder(herd,i,sex); const a=r.animals[0];
+    const {G}=Genome.phenotype(a);
+    const d=document.createElement('div');d.className='row';d.textContent=a.name+' h='+G.height.toFixed(2);document.body.appendChild(d);
+    show(Art.drawCow(G,'side','stand',0).canvas);
+    show(Art.drawCow(G,'side','walk',1).canvas);
+    show(Art.drawCow(G,'side','eat',0).canvas);
+    show(Art.drawCow(G,'down','stand',0).canvas);
+    show(Art.drawCow(G,'up','stand',0).canvas);
+    show(Art.drawCow(G,'side','lie',0).canvas);
+    a.calf=true; show(Art.drawCow(Genome.phenotype(a).G,'side','stand',0).canvas);
+  }
+});
+const d=document.createElement('div');d.className='row';document.body.appendChild(d);
+['down','side','up'].forEach(dir=>[0,1,2].forEach(f=>show(Art.drawFarmer(dir,f))));
+</script></body></html>
